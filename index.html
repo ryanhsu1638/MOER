@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>許恆睿｜影音創作面試展示</title>
+<meta name="claude:search" content="個人作品展示網頁，用於影音創作職缺面試。內含一支 AI 音樂 MV、一支 AI 虛擬人口播短影音、做法說明、能力對照與小提案。視覺帶跳動長條與音波，類似個人作品集網站。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#161a22">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="恆睿作品">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f3f6;--surface:#ffffff;--ink:#161a22;--muted:#5a6272;--red:#d3222f;--gold:#e8a317;--line:#d9dde4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12151b;--surface:#1b202a;--ink:#eef0f4;--muted:#9aa3b2;--red:#ff4d5a;--gold:#f2b134;--line:#2c3340;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12151b;--surface:#1b202a;--ink:#eef0f4;--muted:#9aa3b2;--red:#ff4d5a;--gold:#f2b134;--line:#2c3340;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.75}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:14px 0;font-size:.95rem}
+nav a{color:var(--muted);text-decoration:none;padding:4px 12px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--surface);color:var(--ink);outline:2px solid var(--red)}
+.hero{padding:36px 0 56px}
+.hero p.k{color:var(--muted);margin:0 0 8px}
+h1{font-weight:900;font-size:clamp(2.2rem,8vw,4.6rem);line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+.hero .lead{max-width:34em;font-size:1.1rem;color:var(--muted);margin:0 0 28px}
+.bars{display:flex;align-items:flex-end;gap:5px;height:120px;margin:8px 0 28px}
+.bars i{flex:1;max-width:18px;border-radius:3px;background:var(--red);height:var(--h);transform-origin:bottom;animation:wave 2.4s ease-in-out infinite;animation-delay:calc(var(--n)*70ms)}
+.bars i:nth-child(3n){background:var(--ink)}
+.bars i:nth-child(5n){background:var(--gold)}
+@keyframes wave{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.35)}}
+@media (prefers-reduced-motion:reduce){.bars i{animation:none}}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:500;padding:12px 22px;border-radius:8px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:8px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;font-weight:900;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:38em}
+.work{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px;display:grid;gap:22px;grid-template-columns:1fr}
+@media(min-width:760px){.work{grid-template-columns:1.1fr 1fr;align-items:center}}
+.poster{display:none;aspect-ratio:16/9;border-radius:10px;background:linear-gradient(135deg,var(--ink),#3a2230 60%,var(--red));display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-weight:900;font-size:1.3rem;text-align:center;padding:16px}
+.poster:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.work h3{margin:0 0 8px;font-size:1.25rem}
+.work p{margin:0 0 10px;color:var(--muted)}
+.work{margin-bottom:20px}
+.work video{width:100%;border-radius:10px;background:#000;display:block}
+.work video.tall{max-width:260px;margin:0 auto}
+@media(min-width:760px){.work.two{grid-template-columns:260px 1fr}}
+.flow{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:760px){.flow{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.step:nth-child(2){border-radius:22px}
+.step:nth-child(3){border-radius:4px 22px 4px 22px}
+.step h3{margin:0 0 6px;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.95rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;background:var(--surface);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:.95rem}
+th{font-weight:500;color:var(--muted);background:var(--bg)}
+.tag{display:inline-block;padding:1px 10px;border-radius:99px;font-size:.85rem;font-weight:500}
+.t1{background:var(--red);color:#fff}
+.t2{background:var(--gold);color:#161a22}
+.t3{border:1px solid var(--muted);color:var(--muted)}
+.idea{background:var(--ink);color:var(--bg);border-radius:14px;padding:28px}
+.idea h3{margin:0 0 10px}
+.idea ul{margin:0;padding-left:1.2em}
+.idea li{margin:6px 0}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="頁面導覽">
+  <a href="#works">作品</a><a href="#flow">我的做法</a><a href="#fit">能力對照</a><a href="#idea">小提案</a>
+</nav>
+
+<header class="hero">
+  <p class="k">摩爾證券投資顧問｜影音創作 面試展示</p>
+  <h1>許恆睿<br>用 AI 把想法變成影音</h1>
+  <div class="bars" id="bars" aria-hidden="true"></div>
+  <p class="lead">我用 AI 製作音樂 MV，也用 AI 虛擬人做口播短影音。這個頁面是專門為這次面試準備的，把我的作品和做法一次講清楚。</p>
+  <a class="btn" href="#works">看作品</a><a class="btn alt" href="#idea">看小提案</a>
+</header>
+
+<section id="works">
+  <h2>作品</h2>
+  <p class="sub">三支作品：AI 虛擬人新聞播報、AI 音樂 MV，以及 AI 虛擬人口播短影音。</p>
+
+  <div class="work one">
+    <video controls playsinline preload="metadata" data-key="news" src="videos/news.mp4" aria-label="AI 虛擬人新聞播報"></video>
+    <div>
+      <h3>AI 虛擬人新聞播報｜火箭競賽（模擬作品）</h3>
+      <p>模擬電視新聞的攝影棚流程：虛擬主播在攝影棚播報，搭配畫面、字幕與跑馬燈，約 80 秒。這跟貴公司的節目形式最接近。</p>
+      <p>我負責：整理新聞稿、設定虛擬主播、生成播報與整合畫面。</p>
+    </div>
+  </div>
+
+  <div class="work one">
+    <video controls playsinline preload="metadata" data-key="mv" src="videos/mv.mp4" aria-label="AI 音樂 MV"></video>
+    <div>
+      <h3>AI 音樂 MV｜雨夜街頭</h3>
+      <p>音樂與畫面都由我用 AI 製作，約 1 分鐘，從雨夜街景、紅色老車到燈籠與廟宇，建立電影感的氛圍。</p>
+      <p>我負責：發想主題、寫提示詞、挑選鏡頭、整合音樂與畫面。</p>
+      <p>工具：Google Flow 等 AI 工具。</p>
+    </div>
+  </div>
+
+  <div class="work two">
+    <video class="tall" controls playsinline preload="metadata" data-key="host" src="videos/host.mp4" aria-label="AI 虛擬人口播短影音"></video>
+    <div>
+      <h3>AI 虛擬人口播短影音</h3>
+      <p>由虛擬人擔任主持，用中文口播，搭配字幕做成直式短影音，約 14 秒。畫面、聲音與口型都是 AI 生成。</p>
+      <p>這支是技術示範，題材是輕鬆的辦公室小知識。同樣的做法可以直接換成財經觀念，每週量產。</p>
+      <p>我負責：腳本、虛擬人設定、口播生成、字幕。</p>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <h2>我的做法</h2>
+  <p class="sub">AI 負責生成，方向、取捨和品質由我控制。</p>
+  <div class="flow">
+    <div class="step"><h3>先寫腳本</h3><p>先決定想講什麼、給誰看、用什麼語氣，再開始生成，避免亂試一通。</p></div>
+    <div class="step"><h3>用 Google Flow 做畫面與音樂</h3><p>反覆調整提示詞，挑出最符合分鏡的版本，淘汰不一致的片段。MV 就是這樣做出來的。</p></div>
+    <div class="step"><h3>虛擬人口播</h3><p>虛擬人用中文講稿口播，不必真人出鏡，角色與風格一致，適合每週固定產出。</p></div>
+  </div>
+</section>
+
+<section id="fit">
+  <h2>能力對照</h2>
+  <p class="sub">對照職缺條件，我實話實說。</p>
+  <div class="scroll"><table>
+    <tr><th>職缺條件</th><th>目前程度</th><th>說明</th></tr>
+    <tr><td>熟悉 AI 工具、AI 生圖、AI 生影片</td><td><span class="tag t1">主力強項</span></td><td>可獨立完成音樂、影片與虛擬人作品</td></tr>
+    <tr><td>抓重點、創意發想、腳本撰寫</td><td><span class="tag t2">持續加強</span></td><td>先寫腳本再生成，已有固定流程</td></tr>
+    <tr><td>團隊合作、跨部門溝通</td><td><span class="tag t2">願意配合</span></td><td>會先確認需求與合規要求，再動手</td></tr>
+    <tr><td>影片剪輯、特效合成、PS／AI 設計</td><td><span class="tag t3">學習中</span></td><td>正在補強，學習速度快，可從簡單任務上手</td></tr>
+    <tr><td>單眼、攝影機拍攝</td><td><span class="tag t3">學習中</span></td><td>AI 畫面可補足部分需求，拍攝願意從頭學</td></tr>
+  </table></div>
+</section>
+
+<section id="idea">
+  <h2>小提案</h2>
+  <p class="sub">如果加入，我想這樣幫公司做影音。</p>
+  <div class="idea">
+    <h3>用 AI 虛擬人，把財經知識做成每週短影音</h3>
+    <ul>
+      <li>固定一位虛擬人主持，建立辨識度，粉絲看到就知道是摩爾。</li>
+      <li>每支 30～60 秒，只講一個觀念，例如「什麼是停損」。</li>
+      <li>搭配自製的輕鬆音樂，呼應公司愛做 LOVE MORE 改編曲的氛圍。</li>
+      <li>內容以教育與形象為主，不報明牌、不保證獲利，交給合規同仁先審過再發布。</li>
+    </ul>
+  </div>
+</section>
+
+<footer>本頁為面試個人作品展示，非公司正式內容，亦不構成任何投資建議。作品為 AI 輔助生成。</footer>
+</div>
+<script>
+var b=document.getElementById('bars'),h='';
+for(var i=0;i<40;i++){var v=20+Math.round(Math.abs(Math.sin(i*0.55)*60+Math.sin(i*1.7)*20));h+='<i style="--h:'+v+'%;--n:'+i+'"></i>';}
+b.innerHTML=h;
+
+(function(){
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('service-worker.js').catch(function(){});}
+  try{
+    var vids=document.querySelectorAll('video[data-key]');
+    var req=indexedDB.open('moore-showcase',1);
+    req.onupgradeneeded=function(){req.result.createObjectStore('viewed');};
+    req.onsuccess=function(){
+      var db=req.result;
+      function mark(v){var h=v.parentElement.querySelector('h3');if(h&&!h.querySelector('.tag')){var t=document.createElement('span');t.className='tag t3';t.textContent='已播放';t.style.marginLeft='8px';h.appendChild(t);}}
+      vids.forEach(function(v){
+        var k=v.dataset.key;
+        var g=db.transaction('viewed').objectStore('viewed').get(k);
+        g.onsuccess=function(){if(g.result){mark(v);}};
+        v.addEventListener('ended',function(){
+          try{db.transaction('viewed','readwrite').objectStore('viewed').put(true,k);}catch(e){}
+          mark(v);
+        });
+      });
+    };
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
